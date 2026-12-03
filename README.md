@@ -35,4 +35,7 @@ También agradezco a Dribbble, por servirme de inspiración para el diseño de l
 Andrew Guerra Montoya
 
 
+PSDT: Por si acaso, el CRUD esta en la galeria porque quiero que hay la gente pueda subir fotos de los animales y es lo que le veo más sentido, problema, el menu funciona,esta ahi, el resto no, no se que pasa, otro dia me gustaria preguntarte,he buscado algunos videos pero ninguna me encuentra una solucion, le pregunte a chatgpt, pero creo que ahora esta peor, asi que por ahora te envio esto.
+
+
 
