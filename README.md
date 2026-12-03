@@ -1,17 +1,38 @@
-GranCan
+🐶 GranCan
 
-Descripción
-GranCan es una pagina web que nació de un pequeño negocio que tenia durante este verano, simplemente era un negocio de pasear perros, pero con los recientes eventos que sufri hicieron que le diera una vuelta a la idea, ahora GranCan es un web segura de adopción de animales, en que gente puede adoptar o dar en adopción animales de las que ya no pueden cuidar.
-Ademas de que pueden subir las fotos de sus mascotas para que las vean para que la gente se animen a adoptar o contactar otros centros de adopción asociados a mi empresa.
+**GranCan** es una plataforma web dedicada a la adopción responsable de animales, cuyo objetivo es facilitar el contacto entre personas que desean adoptar una mascota y aquellas que, por diferentes circunstancias, ya no pueden hacerse cargo de ella.
 
+📖 Sobre el proyecto
 
-pdts: la zona de la galeria solo es un placeholder por ahora, no funciona del todo como me gustaria pero cambian.
+GranCan nació a partir de un pequeño negocio personal que comenzó durante el verano: un negocio dedicado al paseo de perros.
 
-Agradecimientos:
+Y ahora esa idea a evolucionado, decidí darle una vuelta a la idea original y convertirla en un proyecto con un propósito social: crear una plataforma segura para la adopción de animales.
 
-Agradezco a mi madre que me dio la idea original y a ChronoTask - Landing Page en dribble para inspirarme para el diseño de mi web.
-https://dribbble.com/shots/25000009-ChronoTask-Landing-Page
+A través de GranCan, los usuarios pueden:
 
+- Adoptar animales:descubrir mascotas que buscan un nuevo hogar.
+- Dar animales en adopción: publicar animales que ya no pueden cuidar para encontrarles una nueva familia.
+- Compartir fotografías: subir imágenes de sus mascotas para darles visibilidad y animar a otras personas a adoptar.
+- Contactar con centros de adopción: encontrar y ponerse en contacto con centros asociados a la plataforma.
 
-Autor:
+El objetivo principal es fomentar la adopción responsable y ayudar a que cada animal encuentre un hogar y una familia adecuada.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+⚙️ Requisitos previos
+
+Ninguno en especifico, es una web muy accesible, y capaz de funcionar incluso ordenadores de baja potencia.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+🙏 Agradecimientos
+
+Quiero agradecer especialmente a mi madre, quien me dio la idea original que dio lugar a este proyecto.
+También agradezco a Dribbble, por servirme de inspiración para el diseño de la página web.
+
+- https://dribbble.com/shots/25000009-ChronoTask-Landing-Page
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+👨‍💻 Autor
+
 Andrew Guerra Montoya
+
+
+
