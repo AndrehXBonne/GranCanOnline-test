@@ -333,5 +333,8 @@ petSearch.addEventListener("input", () => {
 
 
 
+
+
+
 // Initial application render
 renderPets();
