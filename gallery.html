@@ -43,6 +43,111 @@
         </div>
     </main>
 
+    <!--CRUD-->
+    <section class="adoptions-section">
+
+        <div class="section-container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Conócelos</p>
+
+                <h2>Animales que buscan familia</h2>
+
+                <p>
+                    Estos son algunos de los compañeros que merecen una oportunidad.
+                    Los datos de esta demostración se guardan en tu navegador.
+                </p>
+            </div>
+
+            <div class="pet-toolbar">
+
+                <label class="search-label" for="pet-search">
+                    Buscar por nombre o especie
+                </label>
+
+                <input id="pet-search" type="search" placeholder="Ej. Coco, perro, gato">
+
+            </div>
+
+            <div class="pet-grid" id="pet-list" aria-live="polite"></div>
+
+
+            <div class="management-panel">
+
+                <div class="section-heading compact-heading">
+
+                    <p class="eyebrow">Gestión de animales</p>
+
+                    <h2 id="form-title">Añadir un animal</h2>
+
+                    <p>
+                        Aqui puedes crear y actualizar las fichas
+                        que aparecen en el listado.
+                    </p>
+
+                </div>
+
+                <form id="pet-form" class="pet-form">
+
+                    <input type="hidden" id="pet-id">
+
+                    <div class="form-field">
+                        <label for="pet-name">Nombre</label>
+                        <input id="pet-name" name="name" type="text" maxlength="40" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="pet-species">Especie</label>
+
+                        <select id="pet-species" name="species" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="Perro">Perro</option>
+                            <option value="Gato">Gato</option>
+                            <option value="Conejo">Conejo</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="pet-age">Edad</label>
+
+                        <input id="pet-age" name="age" type="text" maxlength="30" placeholder="Ej. 2 años" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="pet-image">Colocar URL de imagen</label>
+
+                        <input id="pet-image" name="image" type="url" placeholder="https://..." required>
+                    </div>
+
+                    <div class="form-field form-field-wide">
+                        <label for="pet-description">Descripción</label>
+
+                        <textarea id="pet-description" name="description" rows="3" maxlength="220" required></textarea>
+                    </div>
+
+                    <div class="form-actions form-field-wide">
+
+                        <button class="button button-primary" type="submit" id="save-button">
+                            Guardar animal
+                        </button>
+
+                        <button class="button button-secondary" type="reset" id="cancel-button">
+                            Limpiar
+                        </button>
+
+                    </div>
+
+                    <p class="form-message form-field-wide" id="form-message" role="status">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
     <footer>
         <div class="social">
             <a href="#">
@@ -60,7 +165,7 @@
         </div>
 
     </footer>
-
+    <script src="js/script.js"></script>
 </body>
 
 </html>

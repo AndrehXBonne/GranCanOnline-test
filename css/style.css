@@ -180,3 +180,20 @@ h2 {
 
 
 }
+
+@media (max-width: 768px) {
+    .puppy {
+        width: 300px;
+        height: auto;
+        gap: 1rem;
+        
+       
+    }
+}
+
+.adoptions-section {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin:1rem;
+}
